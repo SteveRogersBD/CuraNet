@@ -45,7 +45,7 @@ The system emphasizes **security, reliability, and scalability**, incorporating 
 ---
 
 ## 📂 Project Structure
-
+```
 HealthConnect/
 │── backend/ # Spring Boot backend
 │ ├── src/main/java/com/healthconnect/app
@@ -70,8 +70,7 @@ HealthConnect/
 │── docker/ # Dockerfiles and Compose configs
 │── k8s/ # Kubernetes manifests
 │── README.md
-
----
+```
 
 ---
 
